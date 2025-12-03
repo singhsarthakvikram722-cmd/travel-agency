@@ -1,0 +1,282 @@
+/* General Styling */
+body {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+h1, h2, h3 {
+    color: #e65100; /* Warm Orange/Travel Color */
+    text-align: center;
+}
+
+a {
+    color: #039be5; /* Bright Blue */
+    text-decoration: none;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #01579b; /* Deep Blue */
+    padding: 15px 40px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul a {
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul a:hover {
+    color: #ffc300; /* Yellow highlight */
+}
+
+/* Hero Section */
+.hero-section {
+    text-align: center;
+    padding: 100px 20px;
+    background: url('https://placehold.co/1200x400/039be5/ffffff/text=Incredible+India') center/cover no-repeat;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.hero-section h2 {
+    color: white;
+    font-size: 2.5em;
+}
+
+.hero-section p {
+    font-size: 1.2em;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #e65100; 
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #cc4500;
+}
+
+/* Main Content Layout */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    padding: 40px 0;
+    text-align: center;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin: 30px 0;
+}
+
+/* Packages Grid */
+.package-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.package-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 300px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.package-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.package-card .price {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #039be5;
+    margin: 10px 0;
+}
+
+.book-package-button {
+    display: block;
+    background-color: #ffc300; /* Yellow */
+    color: #333;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.book-package-button:hover {
+    background-color: #e0a800;
+}
+
+/* Gallery Section */
+.photo-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.gallery-item {
+    width: 280px;
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.gallery-item p {
+    font-weight: bold;
+    color: #e65100;
+    margin: 8px 0 0 0;
+}
+
+.gallery-note {
+    font-style: italic;
+    color: #666;
+    margin-top: 20px;
+}
+
+/* Booking Form Styling */
+.booking-form {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.booking-form label {
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.booking-form input, .booking-form select, .booking-form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; 
+}
+
+.booking-form button {
+    background-color: #e65100;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1.05em;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.booking-form button:hover {
+    background-color: #cc4500;
+}
+
+.feedback-message {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Travel Tips Accordion Styling */
+.tip-header {
+    background-color: #039be5;
+    color: white;
+    padding: 15px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+    margin-top: 10px;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+.tip-header:hover {
+    background-color: #0277bd;
+}
+
+.tip-content {
+    padding: 0 15px;
+    background-color: #fff;
+    max-height: 0; /* Important: Start hidden */
+    overflow: hidden;
+    transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+    text-align: left;
+    border: 1px solid #ddd;
+    border-top: none;
+}
+
+.tip-content p {
+    padding: 10px 0;
+}
+
+
+/* Footer Styling */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9em;
+}

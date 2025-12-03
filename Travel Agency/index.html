@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharat Yatra Tours - Explore Incredible India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Bharat Yatra Tours</h1>
+            <ul>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#gallery">Destinations</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#tips">Travel Tips</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="hero" class="hero-section">
+            <h2>Your Journey Starts in Ghaziabad, Your Destination is India!</h2>
+            <p>We offer handpicked tour packages for the most incredible destinations across the subcontinent.</p>
+            <a href="#booking" class="cta-button">Plan Your Trip</a>
+        </section>
+
+        <hr>
+
+        <section id="packages">
+            <h2>Our Top Tour Packages</h2>
+            <div class="package-grid">
+
+                <div class="package-card">
+                    
+                    <h3>Rajasthan Royal Tour (7 Days)</h3>
+                    <p>Explore the magnificent forts and palaces of Jaipur and Udaipur.</p>
+                    <p class="price">Starting from: **₹ 18,500** per person</p>
+                    <a href="#booking" class="book-package-button">Inquire Now</a>
+                </div>
+
+                <div class="package-card">
+                    
+                    <h3>Kerala Backwaters Bliss (5 Days)</h3>
+                    <p>Relax on a houseboat in Alleppey and enjoy the lush greenery.</p>
+                    <p class="price">Starting from: **₹ 15,999** per person</p>
+                    <a href="#booking" class="book-package-button">Inquire Now</a>
+                </div>
+
+                <div class="package-card">
+                    
+                    <h3>Himalayan Adventure (10 Days)</h3>
+                    <p>Trekking and scenic views in Manali and Shimla.</p>
+                    <p class="price">Starting from: **₹ 24,000** per person</p>
+                    <a href="#booking" class="book-package-button">Inquire Now</a>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="gallery">
+            <h2>Popular Indian Destinations Gallery</h2>
+            <div class="photo-gallery">
+                <div class="gallery-item">
+
+[Image of Taj Mahal]
+ <p>Agra, UP</p></div>
+                <div class="gallery-item"> <p>Mumbai, MH</p></div>
+                <div class="gallery-item"> <p>Amritsar, PB</p></div>
+            </div>
+            <p class="gallery-note">Click on any image for more package details!</p>
+        </section>
+
+        <hr>
+
+        <section id="booking">
+            <h2>Quick Booking Inquiry</h2>
+            <form id="inquiry-form" class="booking-form">
+                <label for="name">Your Name:</label>
+                <input type="text" id="inquiry-name" required>
+
+                <label for="phone">Phone Number (10 digits):</label>
+                <input type="tel" id="inquiry-phone" pattern="[0-9]{10}" title="Ten digits required" required>
+
+                <label for="destination">Interested Destination:</label>
+                <select id="inquiry-destination" required>
+                    <option value="">-- Select a Package --</option>
+                    <option value="Rajasthan">Rajasthan Royal Tour</option>
+                    <option value="Kerala">Kerala Backwaters Bliss</option>
+                    <option value="Himalayas">Himalayan Adventure</option>
+                    <option value="Other">Other (Please specify in message)</option>
+                </select>
+
+                <label for="date">Preferred Travel Date:</label>
+                <input type="date" id="inquiry-date" required>
+                
+                <button type="submit">Submit Inquiry</button>
+                <p id="inquiry-message" class="feedback-message"></p>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="tips">
+            <h2>Essential Travel Tips</h2>
+            <div class="tips-accordion">
+                <h3 class="tip-header">1. Carry Cash (INR) for Local Markets</h3>
+                <div class="tip-content">
+                    <p>Always keep small denomination Indian Rupees (₹) handy for street vendors and small shops in less urban areas. Digital payments are popular, but cash is still king for local purchases.</p>
+                </div>
+                <h3 class="tip-header">2. Book Trains and Flights Early</h3>
+                <div class="tip-content">
+                    <p>Popular routes, especially during festivals, get booked months in advance. Plan your itinerary early to secure the best seats and prices.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Bharat Yatra Tours. Head Office: Ghaziabad, UP.</p>
+        <p>Email: info@bharatyatra.in | Phone: +91 88990 01122</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
